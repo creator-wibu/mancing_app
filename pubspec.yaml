@@ -1,0 +1,56 @@
+name: mancing_app
+description: Aplikasi Panduan Mancing dan Mengolah Hasilnya
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get_it: ^8.2.0
+  camera: ^0.11.2
+  tflite_flutter: ^0.11.0
+  image: ^4.0.17
+  permission_handler: ^11.0.1
+  image_picker: ^1.0.4
+  flutter_tts: ^4.2.3
+  url_launcher: ^6.3.2
+  shared_preferences: ^2.2.2
+  flutter_localizations:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: "^0.14.4"
+
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/logo/logo1.png"
+  adaptive_icon_foreground: "assets/images/logo/logo1.png"
+  adaptive_icon_background: "assets/images/logo/logo1.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/developer/
+    - assets/images/content/
+    - assets/images/logo/
+    - assets/images/landing/
+    - assets/images/carousel/
+    - assets/images/ikan/
+    - assets/images/resep/mas/
+    - assets/images/resep/nila/
+    - assets/images/resep/gurame/
+    - assets/images/resep/bawal/
+    - assets/images/resep/patin/
+    - assets/images/resep/mujair/
+    - assets/models/ikan_model.tflite
+    - assets/models/ikan_labels.txt
+    - assets/models/mancinglabel_terbaru.txt
+    - assets/models/mancingterbarumodel.tflite
